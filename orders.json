@@ -1,0 +1,26 @@
+{
+  "SS101": {
+    "customer_name": "Ali",
+    "product": "Laptop",
+    "status": "Shipped",
+    "delivery_date": "2027-01-03"
+  },
+  "SS102": {
+    "customer_name": "Sara",
+    "product": "Headphones",
+    "status": "Processing",
+    "delivery_date": "2027-01-05"
+  },
+  "SS103": {
+    "customer_name": "Ahmed",
+    "product": "Smartphone",
+    "status": "Delivered",
+    "delivery_date": "2026-12-29"
+  },
+  "SS104": {
+    "customer_name": "Ayesha",
+    "product": "Keyboard",
+    "status": "Pending",
+    "delivery_date": "2027-01-07"
+  }
+}

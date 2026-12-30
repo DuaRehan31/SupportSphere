@@ -1,0 +1,19 @@
+
+{
+  "type": "function",
+  "function": {
+    "name": "lookup_order_status",
+    "description": "Find customer order details and current delivery status using an order ID.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "The customer's order ID, for example SS101."
+        }
+      },
+      "required": ["order_id"],
+      "additionalProperties": false
+    }
+  }
+}
